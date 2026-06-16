@@ -1,0 +1,33 @@
+{
+  "uuid": "e7d12d12-566a-4b13-a7c0-057c9a5db16b",
+  "shortName": "ocwatch",
+  "longName": "opencode watch",
+  "companyName": "Pebble",
+  "versionLabel": "0.1.2",
+  "sdkVersion": "3",
+  "enableMultiJS": true,
+  "targetPlatforms": ["basalt", "chalk", "diorite", "emery"],
+  "watchapp": {
+    "watchface": false
+  },
+  "appKeys": {
+    "cmd": 0,
+    "index": 1,
+    "total": 2,
+    "session_id": 3,
+    "title": 4,
+    "directory": 5,
+    "agent": 6,
+    "status": 7,
+    "summary": 8,
+    "context": 9,
+    "prompt": 10,
+    "error": 11,
+    "request_id": 12,
+    "request_kind": 13
+  },
+  "resources": {
+    "media": []
+  },
+  "capabilities": ["configurable"]
+}
